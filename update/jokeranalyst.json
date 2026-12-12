@@ -1,0 +1,12 @@
+{
+ "product": "JAN",
+ "flavor": "customer",
+ "ver": "1.5",
+ "url": [
+  "https://raw.githubusercontent.com/1joker4forex-crypto/joker-license/main/update/JokerAnalyst-Setup-1.5.exe",
+  "https://github.com/1joker4forex-crypto/joker-license/raw/main/update/JokerAnalyst-Setup-1.5.exe"
+ ],
+ "sha256": "168ea27d1e0c8876a922db3099775505e33f0d00bea3064e561299a0937b774b",
+ "size": 25815081,
+ "sig": "0f5b93222e238e1ab1785b298a4f78dd604a6bfb923af7cb39a9fb98e9e2b20e7dff4f6e327d087ecc9e7315e8f8e3290c9c8a1d35d4635ed2f1d154601d4400"
+}
