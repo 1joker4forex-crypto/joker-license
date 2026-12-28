@@ -1,0 +1,11 @@
+{
+ "product": "JCB",
+ "flavor": "customer",
+ "ver": "1.3.4",
+ "url": [
+  "https://github.com/1joker4forex-crypto/joker-license/releases/download/jcb-1.3.4/JokerC2Bot-Setup-1.3.4.exe"
+ ],
+ "sha256": "506ea62c53081530bfd0e009a9059f687fdd3f449699fef5c9fe62537c5a1b0c",
+ "size": 23683055,
+ "sig": "b4b297a88cfdc3fbee279d00271f7926da667d1b3790c8f8a00fc9cd299fb52a4c5beb1e021f0f085524a436e9d26bf99fa4775d2fe2440e10c44f2a9d8afd07"
+}
