@@ -1,12 +1,11 @@
 {
  "product": "JAT",
  "flavor": "customer",
- "ver": "1.18",
+ "ver": "1.23",
  "url": [
-  "https://raw.githubusercontent.com/1joker4forex-crypto/joker-license/main/update/JokerAutoTrader-Setup-1.18.exe",
-  "https://github.com/1joker4forex-crypto/joker-license/raw/main/update/JokerAutoTrader-Setup-1.18.exe"
+  "https://github.com/1joker4forex-crypto/joker-license/releases/download/jat-1.23/JokerAutoTrader-Setup-1.23.exe"
  ],
- "sha256": "557a998ffe59380021f03d9584dece4ebb2db041e367e4c2607125bf20461514",
- "size": 23607509,
- "sig": "f87e5707091a05dff2d3e7634cd0b5ac3d78a5504b9028bdb376e9d88a3fb6ccca9b92eb207b269bf8995015762ddbae1bd330f65f939a97e9ab0cb4aa182008"
+ "sha256": "7879de014453acb5841cd83e42995c9a17f9598df9134012e59f6712cf3a3ca0",
+ "size": 23746312,
+ "sig": "52582f32601a5fc8312a2fc6087320fb6ba3ae9369736a7b4480e79885b556b87be113c3c658b634dc7a0fa82e4d25c27925c16104fc71a2ec812e136bfe590f"
 }
