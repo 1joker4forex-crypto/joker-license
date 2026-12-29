@@ -1,0 +1,11 @@
+{
+ "product": "JEB",
+ "flavor": "v19",
+ "ver": "1.9.6",
+ "url": [
+  "https://github.com/1joker4forex-crypto/joker-license/releases/download/jeb19-1.9.6/JokerElliottBot-Setup-1.9.6.exe"
+ ],
+ "sha256": "6544c63f030197f711df9c767e1dd72669aa0f06c4c6b066f3220128980e05aa",
+ "size": 23852227,
+ "sig": "e70da713a3d9814ce96f12e89b840b8fcb9ed381df7fb0f4b12218861637290cfc180388f62a7dc18b358408a77e1c7bfbc88cc56740ec92d81af3df412ef300"
+}
