@@ -1,11 +1,11 @@
 {
  "product": "JTB",
  "flavor": "customer",
- "ver": "1.9.3",
+ "ver": "1.9.4",
  "url": [
-  "https://github.com/1joker4forex-crypto/joker-license/releases/download/jtb-1.9.3/JokerTripleBot-Setup-1.9.3.exe"
+  "https://github.com/1joker4forex-crypto/joker-license/releases/download/jtb-1.9.4/JokerTripleBot-Setup-1.9.4.exe"
  ],
- "sha256": "410fc0f4986868611481f0e949cf1912ee4c5f7cd756e004df6876a8dcc0aa33",
- "size": 26361664,
- "sig": "cbf62e55dce74e48c3e546b0afee8e4c835d2c039d808ad59bd460c03b43a5e72f7d212cf993a894d7fa03f6cbe3252ba23534c97b222c5c4ff903929cbd3d0b"
+ "sha256": "174a3c073ea382b5b0a3ca747a5846f2ea27d62d7997eed1099c5c685b6981a5",
+ "size": 26367348,
+ "sig": "95f6137c00c97f3a36f7fee3ceb6709240b774e4bd2187b5e41f447dbc2f3f70338bb492f811dd4cfcaa0f15b358a5f32be1501d01186f4cee31152ce0836b0d"
 }
