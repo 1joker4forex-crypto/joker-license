@@ -1,0 +1,11 @@
+{
+ "product": "JEW",
+ "flavor": "customer",
+ "ver": "1.1.0",
+ "url": [
+  "https://github.com/1joker4forex-crypto/joker-license/releases/download/jew-1.1.0/JokerElliottWave-Setup-1.1.0.exe"
+ ],
+ "sha256": "8cad27a7d2166586b24f9fb90d6015a146d9491a46c8f313a23123fcb2a0719f",
+ "size": 24587012,
+ "sig": "6e7b7a20a14a16dd12a10a12c1cf6cd96fa52ff0faa000f2bd27327fd3753987c2d27186a6123bf1c1775fd5a34603a883c9f59a64b1e7459a006c549e5f020b"
+}
