@@ -1,13 +1,13 @@
 {
  "product": "JC2M",
  "flavor": "customer",
- "ver": "1.2.1",
+ "ver": "1.2.2",
  "url": [
-  "https://github.com/1joker4forex-crypto/joker-license/releases/download/jc2m-1.2.1/JokerC2Manager-Setup-1.2.1.exe"
+  "https://github.com/1joker4forex-crypto/joker-license/releases/download/jc2m-1.2.2/JokerC2Manager-Setup-1.2.2.exe"
  ],
- "sha256": "777711799a3338f5d8cb27cfad839aa0723d0e52818b655e57878626f48f23db",
- "size": 30833634,
- "notes_ar": "\u0634\u0627\u0634\u0629 \u0623\u0628\u0633\u0637 \u0648\u0623\u0633\u0631\u0639 \u0641\u064a \u0627\u0644\u0642\u0631\u0627\u0621\u0629. \u0627\u0644\u0635\u0641\u0642\u0629 \u062c\u062f\u0648\u0644 \u0648\u0627\u0636\u062d\u060c \u0648\u062a\u062e\u062a\u0627\u0631 \u062a\u062a\u0642\u0641\u0644 \u0641\u064a\u0646\u060c \u0648\u062a\u062e\u062a\u0627\u0631 \u0627\u0644\u0623\u0633\u0648\u0627\u0642 \u0627\u0644\u0644\u064a \u062a\u0647\u0645\u0643.",
- "notes_en": "Simpler, quicker to read screens. Clear trade table, choose where it closes, pick your markets.",
- "sig": "0bf6a438a0fb0f14efd88b324eb5b6e8de4a762c3656d2fa5c06180b4d08081eb338c8903cbda229e3b413ffaa702ac50c66da7c699133581c048c2e2907e400"
+ "sha256": "0863e6311a0da12bb73f48598196957b559d4228305df063c56d12282b237f06",
+ "size": 30832403,
+ "notes_ar": "\u0627\u062e\u062a\u064a\u0627\u0631 \u0627\u0644\u0647\u062f\u0641 \u0641\u064a \u0635\u0641\u062d\u0629 \u0627\u0644\u0646\u062a\u0627\u064a\u062c \u0628\u0642\u0649 \u0644\u0644\u0645\u0642\u0627\u0631\u0646\u0629 \u0628\u0633\u060c \u0648\u0645\u0634 \u0628\u064a\u063a\u064a\u0631 \u0625\u0639\u062f\u0627\u062f\u0627\u062a\u0643",
+ "notes_en": "Choosing a target on the Results page is now for comparison only and no longer changes your settings",
+ "sig": "46b7081fffd9be49d607bbc717e0e7cc118f786f7ee5fcad371fade3cd90af9d6083943564ea153d37c1987cddd0ce98a73357c31e1a9596ca41455de4809106"
 }
